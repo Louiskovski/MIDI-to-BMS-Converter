@@ -124,7 +124,7 @@ And to ensure that it is mapped correctly, these 3 markers are added to each MID
 [Example Midi](https://kuribo64.net/get.php?id=ILKzVVdTy1yBHYZF)
 
 ### 🎹 Timing and CIT Data Generation
-[Example Midis can be found here](https://kuribo64.net/get.php?id=a4CYBEd7UATFY33s)
+[Example Midis can be found here (SMG2 only!)](https://kuribo64.net/get.php?id=a4CYBEd7UATFY33s)
 
 Beat data for timing things like beat blocks, as well as associated chord and note scale data for effects such as item jingles can be generated as follows.
 
