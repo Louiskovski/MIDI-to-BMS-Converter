@@ -14,15 +14,6 @@ For beats and jingle effects (JayChord):
 * Timing Track Generation, including necessary compression (via subcalls)
 * Provides you with the necessary MultiBgmInfo information after conversion
 
-## Usage
-Drag and drop your Midi on one of the bat files or use command line usage:
-`python MIDI-to-BMS.py Input.mid Output.bms LogarithmicConvert? ForTwilightPrincess?`
-
-- **LogarithmicConvert?** *True* if you want to convert from linear to logarithmic volume ratios (rare situation), otherwise *False* 
-- **ForTwilightPrincess?** If *True* it adds an F9 command ("JASSeqParser::cmdSyncCPU") to each channel which is required for *Twilight Princess*, otherwise *False*
-
-Example: python MIDI-to-BMS.py HappyBirthday.mid ToYou.bms True False
-
 ## Preparation
 You need:
 * **Python**
@@ -31,6 +22,15 @@ You need:
 To install Mido, open command line and enter ***pip install mido*** 
 
 The Bat files with "compressed" requires path to a compress tool, such as yaz0enc.exe from [RARC Tools](https://kuribo64.net/get.php?id=5c98RKoV3uJdGBin). Open the Bat with a text editor and replace "C:\Tools\yaz0enc.exe" with path to the exe.
+
+## Usage
+Drag and drop your Midi on one of the bat files or use command line usage:
+`python MIDI-to-BMS.py Input.mid Output.bms LogarithmicConvert? ForTwilightPrincess?`
+
+- **LogarithmicConvert?** *True* if you want to convert from linear to logarithmic volume ratios (rare situation), otherwise *False* 
+- **ForTwilightPrincess?** If *True* it adds an F9 command ("JASSeqParser::cmdSyncCPU") to each channel which is required for *Twilight Princess*, otherwise *False*
+
+Example: python MIDI-to-BMS.py HappyBirthday.mid ToYou.bms True False
 
 ### Instruments
 The instrument event values defined in the Midi (Program Change, Bank Select (MSB and LSB)) are transferred directly to the BMS.
