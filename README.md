@@ -7,7 +7,7 @@ Converts Midis to JAudio2 BMS sequence format, used by Wii and GameCube games li
 * Correct Pitch Bend Conversion
 * Support for all common time signatures, including changes throughout the song
 * Support for BPM changes during the song
-* Voice stacking support (Up to 7 notes can be played simultaneously on a single channel)
+* Voice stacking support (Up to 7 (equal) notes can be played simultaneously on a single channel)
 ### Super Mario Galaxy features
 For beats and jingle effects (JayChord):
 * CIT Generation with a more compact format that saves unnecessary file space
@@ -39,6 +39,8 @@ So if you have mixed a Midi with the soundfont file extracted from the game, the
 Provided that your DAW/midi editor also exports them!
 
 💡 If there are no Bank Select commands in the Midi, the game will use bank 0 as default.
+
+❕ [This guide shows one way to use SF2 SoundFont files in any DAW](https://docs.google.com/document/d/17vLGPpG3Sv9g3oGrXLp_pAMABbpKuvDd/edit#heading=h.43f0uij9hx91)
 
 #### Bank Enlarge Function
 Unlike MIDI, the BMS format can process program change values up to 255, which is used in some cases like The Legend of Zelda: Twilight Princess.
