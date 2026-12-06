@@ -1,7 +1,16 @@
 # MIDI-to-BMS-Converter
 Converts Midis to JAudio2 BMS sequence format, used by Wii and GameCube games like *Super Mario Galaxy 1 &amp; 2's* and *The Legend of Zelda: Twilight Princess*.
 
-Can also generate Mario Galaxy timing tracks (for beats and CIT usage) and CIT files (chord and scale for effects).
+## Features
+* Compatible with all MIDI formats
+* Loop support via MIDI markers
+* Correct Pitch Bend Conversion
+* Support for all common time signatures, including changes throughout the song
+* Support for BPM changes during the song
+### Super Mario Galaxy features
+For beats and jingle effects:
+* CIT Generation with a more compact format that saves unnecessary file space
+* Timing Track Generation, including necessary compression (via subcalls)
 
 ## Usage
 Drag and drop your Midi on one of the bat files or use command line usage:
@@ -11,6 +20,16 @@ Drag and drop your Midi on one of the bat files or use command line usage:
 - **ForTwilightPrincess?** If *True* it adds an F9 command ("JASSeqParser::cmdSyncCPU") to each channel which is required for *Twilight Princess*, otherwise *False*
 
 Example: python MIDI-to-BMS.py HappyBirthday.mid ToYou.bms True False
+
+## Preparation
+You need:
+* **Python**
+* **Mido Python Module**
+
+To install Mido, open command line and enter ***pip install mido*** 
+
+The Bat files with "compressed" requires path to a compress tool, such as yaz0enc.exe from [RARC Tools](https://kuribo64.net/get.php?id=5c98RKoV3uJdGBin). Open the Bat with a text editor and replace "C:\Tools\yaz0enc.exe" with path to the exe.
+
 ### Instruments
 The instrument event values defined in the Midi (Program Change, Bank Select (MSB and LSB)) are transferred directly to the BMS.
 
@@ -58,7 +77,7 @@ Currently, the following midi controllers will be imported to the BMS:
 Pitchwheel is also supported.
 Additionally it can be used in combination with RPN Pitch Bend Sensitivity.
 
-However, only an RPN value of up to 6579 is supported. It is recommended to use only an RPN value of 5000 or less, as higher values will lead to incorrect results.
+However, only RPN values up to 6579 are supported, since the BMS format does not support higher pitch values.
 
 #### Misc
 BPM changes during the song are also supported.
@@ -193,15 +212,6 @@ When converting a prepared Midi, additional information, including the notes, is
 #### Additional Notes
 * If you want to use your timing and chord data for a streamed song, the song must be in AST format at 32000 Hz.
 * The timing track is automatically ‘compressed’ (using subcalls), which saves a lot of storage space without losing any data.
-
-## Preparation
-You need:
-* **Python**
-* **Mido Python Module**
-
-To install Mido, open command line and enter ***pip install mido*** 
-
-The Bat files with "compressed" requires path to a compress tool, such as yaz0enc.exe from [RARC Tools](https://kuribo64.net/get.php?id=5c98RKoV3uJdGBin). Open the Bat with a text editor and replace "C:\Tools\yaz0enc.exe" with path to the exe.
 
 ## Plans for Updates
 * Control about BMS-only events (such as jumping to other parts of the song) via Markers or similar
