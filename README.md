@@ -45,7 +45,6 @@ Unlike MIDI, the BMS format can process program change values up to 255, which i
 
 In such a case, you can use the **Bank Enlarge Function** described below.
 
-(A little tutorial on how to extract the soundfont from the game for DAW use will be coming soon.)
 ### Synthesizer Info
 The game uses a sample based synth with oscillators, [find more technical info here](https://web.archive.org/web/20241104204514/https://xayr.gay/wiki/IBNK).
 * It can play up to 7 notes simultaneously per channel.
