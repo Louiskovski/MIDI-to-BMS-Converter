@@ -1,4 +1,4 @@
-# MIDI-to-BMS-Converter
+# MIDI to BMS Converter
 Converts Midis to JAudio2 BMS sequence format, used by Wii and GameCube games like *Super Mario Galaxy 1 &amp; 2's* and *The Legend of Zelda: Twilight Princess*.
 
 ## Features
