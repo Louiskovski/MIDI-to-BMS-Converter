@@ -80,7 +80,7 @@ Currently, the following midi controllers will be imported to the BMS:
 Pitchwheel is also supported.
 Additionally it can be used in combination with RPN Pitch Bend Sensitivity.
 
-However, only RPN values up to 6579 are supported, since the BMS format does not support higher pitch values.
+However, only RPN values up to 5000 are supported, since the BMS format does not support higher pitch values.
 
 #### Misc
 BPM changes during the song are also supported.
