@@ -7,10 +7,12 @@ Converts Midis to JAudio2 BMS sequence format, used by Wii and GameCube games li
 * Correct Pitch Bend Conversion
 * Support for all common time signatures, including changes throughout the song
 * Support for BPM changes during the song
+* Voice stacking support (Up to 7 notes can be played simultaneously on a single channel)
 ### Super Mario Galaxy features
-For beats and jingle effects:
+For beats and jingle effects (JayChord):
 * CIT Generation with a more compact format that saves unnecessary file space
 * Timing Track Generation, including necessary compression (via subcalls)
+* Provides you with the necessary MultiBgmInfo information after conversion
 
 ## Usage
 Drag and drop your Midi on one of the bat files or use command line usage:
