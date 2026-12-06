@@ -8,6 +8,8 @@ Converts Midis to JAudio2 BMS sequence format, used by Wii and GameCube games li
 * Support for all common time signatures, including changes throughout the song
 * Support for BPM changes during the song
 * Voice stacking support (Up to 7 (equal) notes can be played simultaneously on a single channel)
+* No limit on the number of channels with percussion
+  * This is only an optional rule intended for MIDI files with GM instruments. BMS and MIDI have no such restriction.
 ### Super Mario Galaxy features
 For beats and jingle effects (JayChord):
 * CIT Generation with a more compact format that saves unnecessary file space
